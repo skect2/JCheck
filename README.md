@@ -1,4 +1,4 @@
-# Ai_MegaList
+# EverNotes
 
 ## Learning Goals
 
