@@ -1,4 +1,4 @@
-# EverNotes
+# JCheck
 
 ## Learning Goals
 
